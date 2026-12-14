@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a reproducible problem with KOR+.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        KOR+ v0.3.1 is an early demo. Do not include credentials, private configuration, personal data, or sensitive provider information. Report security issues privately as described in SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Include this if you have access to a build.
+      placeholder: "e.g. 0.3.1"
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      description: Include the device model and Android version, if known.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe the actions that led to the problem.
+      placeholder: "1. ...\n2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Add only information that is safe to share publicly. Redact personal or sensitive details.
