@@ -1,9 +1,12 @@
 <p align="center">
-  <img src="assets/logo.png" alt="KOR+ logo" width="360" />
+  <img src="assets/logo.png" width="130" alt="KOR+ Logo">
 </p>
 
 <h1 align="center">KOR+</h1>
-<p align="center">An independent Android sports-app demo.</p>
+
+<p align="center">
+  A modern Android sports media player.
+</p>
 
 <p align="center">
   <img alt="Version 0.3.1" src="https://img.shields.io/badge/version-v0.3.1-000000?style=flat-square" />
