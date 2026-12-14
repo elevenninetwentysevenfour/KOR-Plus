@@ -1,97 +1,88 @@
 <p align="center">
-  <img src="assets/logo.png" alt="KOR+ logo" width="240" />
+  <img src="assets/logo.png" alt="KOR+ logo" width="360" />
 </p>
 
 <h1 align="center">KOR+</h1>
-<p align="center"><strong>A cleaner sports viewing experience for Android.</strong></p>
+<p align="center">An independent Android sports-app demo.</p>
+
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-0.3.1-242424?style=flat-square" />
-  <img alt="Platform" src="https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img alt="Status" src="https://img.shields.io/badge/status-Early%20Demo-orange?style=flat-square" />
+  <img alt="Version 0.3.1" src="https://img.shields.io/badge/version-v0.3.1-000000?style=flat-square" />
+  <img alt="Android" src="https://img.shields.io/badge/platform-Android-000000?style=flat-square&logo=android&logoColor=white" />
+  <img alt="Kotlin" src="https://img.shields.io/badge/language-Kotlin-000000?style=flat-square&logo=kotlin&logoColor=white" />
+  <img alt="Development status: early demo" src="https://img.shields.io/badge/status-Early%20Demo-000000?style=flat-square" />
 </p>
-<p align="center"><a href="../../releases">Releases</a> · <a href="../../issues">Report a bug</a> · <a href="#roadmap">Roadmap</a></p>
 
-> **Early development preview:** KOR+ is an experimental personal project, not a finished streaming service. Features and compatibility may change.
+<p align="center">
+  <a href="https://github.com/elevenninetwentysevenfour/KOR-Plus/releases">Releases</a>
+  · <a href="https://github.com/elevenninetwentysevenfour/KOR-Plus/issues">Issues</a>
+  · <a href="#roadmap">Roadmap</a>
+</p>
 
-## About KOR+
+> **KOR+ v0.3.1 is an early demo, not a finished or production-ready app.** This repository does not currently include the Android source project, an installable APK, or a published release. Features, availability, and compatibility are not guaranteed.
 
-KOR+ is an Android sports media player project focused on a minimal black-and-white interface, straightforward event browsing and a comfortable viewing experience. Football and basketball are the first two categories.
+## About
+
+KOR+ is an early Android app concept for browsing sports events and exploring a simple viewing experience, with a minimal black-and-white presentation. It is an independent project and is not affiliated with leagues, teams, broadcasters, or rights holders.
 
 ## My story
 
-Hey, I'm Reey, a young developer from Morocco. I enjoy football, technology and designing things that feel good to use.
-
-I started KOR+ to explore how I could turn my own idea for a sports viewing app into a real Android application. I'm learning through AI-assisted development, testing on my phone, fixing bugs and improving the design one version at a time.
-
-This is still a demo, not a commercial product. I wanted to share the progress, get constructive feedback and keep learning along the way.
+I'm Reey, a young developer from Morocco with a passion for technology, football, and app development. I started KOR+ to learn by turning an idea for a sports app into something real: exploring the design, trying out app features, and improving through experimentation. This demo is one step in that journey, and sharing it is a way to document progress and learn from constructive feedback.
 
 ## Features
 
-| Feature | Status |
-| :--- | :--- |
-| Football and basketball navigation | Implemented |
-| Event cards, team logos and kickoff times | Implemented; depends on metadata availability |
-| Automatic catalog refresh | Implemented |
-| Automatic source selection and saved quality preference | Implemented; depends on available sources |
-| Native and embedded playback interfaces | Experimental |
-| Fullscreen and landscape viewing | Implemented; device testing ongoing |
-| Picture-in-picture | Experimental; video-only PiP not yet verified |
-| Organized playback settings | Implemented |
-| Live scores and match clock | In development |
+The v0.3.1 demo has been described as exploring:
+
+- Football and basketball event browsing.
+- Event cards with team details and kickoff times, where data is available.
+- Reorganized playback settings, bottom playback controls, and a saved source preference.
+- Native or embedded player interfaces.
+- Fullscreen and landscape viewing experiments.
+- Scoreboard matching improvements; reliable live scores remain in development.
+
+This is an early demo. These items are not a promise of complete, reliable, or currently downloadable functionality.
+
+### Playback and content authorization
+
+Playback depends on external providers and the availability of their services. KOR+ does not host or supply broadcasts. Use it only with content you are authorized to access, and follow the provider's terms and applicable laws. Provider availability, stream compatibility, and playback quality are outside this project's control.
 
 ## Screenshots
 
-Screenshots of the event list, settings, player, landscape mode and picture-in-picture will be added with the public demo. See the Releases page for available preview assets.
+<p align="center"><em>Authentic application screenshots will be added when available. No screenshots are included yet.</em></p>
 
-## Download
+Screenshots belong in [`assets/screenshots/`](assets/screenshots/). Only genuine captures from the app will be added; sensitive information should be removed before sharing.
 
-**Version 0.3.1 — Developer Preview**
+## Installation
 
-When the public demo APK is available:
+There is no v0.3.1 APK or Android source project in this repository at this time, so KOR+ cannot currently be installed or built from these files. No APK is provided or implied by this preview documentation.
 
-1. Open the [Releases page](../../releases).
-2. Download `KOR-Plus-0.3.1-demo.apk` from the release assets.
-3. Install the APK on a compatible Android device. Review the Android installation prompt and only install builds you trust.
-4. Open KOR+ and explore the demo.
-
-The demo is intended for authorized test media only. It is not an official broadcaster or a subscription replacement.
-
-## Tech stack
-
-- Kotlin and Android SDK
-- Jetpack Compose and Material Design 3
-- AndroidX Media3 / ExoPlayer
-- Android WebView
-
-## Roadmap
-
-- [x] Initial Android interface
-- [x] Football and basketball navigation
-- [x] KOR+ branding and refined event cards
-- [x] Playback preferences and bottom controls
-- [ ] Reliable scoreboard integration
-- [ ] Verify video-only picture-in-picture
-- [ ] Improve rotation and playback reliability
-- [ ] Complete supported player controls
-- [ ] Expand device testing
+When an installable build is published, it will be linked from the [Releases page](https://github.com/elevenninetwentysevenfour/KOR-Plus/releases). Install only builds from a source you trust, review Android's installation prompt, and use authorized content.
 
 ## Known limitations
 
-- Event metadata, logos, qualities and source availability can vary.
-- Scores and live match clocks are not yet reliable and may be hidden.
-- Some controls are limited by the active playback engine.
-- End-to-end live video/audio and video-only picture-in-picture were not fully verified for v0.3.1.
+- v0.3.1 is an early demo and is not production-ready.
+- The repository does not yet contain app source or an installable build.
+- Playback depends on external providers; services, streams, and formats may change or be unavailable.
+- Event data, logos, and schedules may be incomplete or unavailable.
+- Live scores may be unreliable, and some controls depend on the active player.
+- Live video/audio playback and video-only picture-in-picture have not been verified.
+- Device, Android-version, and player compatibility have not been established.
+- No application screenshots are available in this repository yet.
 
-The local development report for v0.3.1 records 23 passing unit tests, two passing emulator tests and zero lint errors. These results do not establish compatibility with every device or stream.
+## Roadmap
+
+- [ ] Publish the Android source project and reproducible build instructions.
+- [ ] Add a genuine v0.3.1 demo package when it is ready for distribution.
+- [ ] Add authentic, privacy-checked application screenshots.
+- [ ] Improve event data and document its sources and limitations.
+- [ ] Test playback and controls across supported devices and Android versions.
+- [ ] Document supported features and known issues for each preview.
 
 ## Feedback
 
-Found a bug? Have a design suggestion? Open an [issue](../../issues) with your Android version, app version and steps to reproduce. Please remove private information from screenshots or logs.
+Please use the [issue tracker](https://github.com/elevenninetwentysevenfour/KOR-Plus/issues) for bugs and suggestions. Include relevant app/device details when available, and remove personal information, credentials, and private configuration from logs or screenshots.
 
-## Content and project rights
-
-KOR+ is an independent development project and does not own or host sports broadcasts. External media, logos and data remain subject to their respective rights and terms. The public demo is intended to use authorized media only. No affiliation with sports leagues or broadcasters is implied.
+For security-sensitive reports, see [SECURITY.md](SECURITY.md).
 
 ---
-<p align="center">Made in Morocco 🇲🇦 · Built with curiosity, one update at a time.</p>
+
+<p align="center">Made in Morocco · Built with curiosity.</p>
