@@ -34,8 +34,10 @@ The v0.3.1 demo has been described as exploring:
 
 - Football and basketball event browsing.
 - Event cards with team details and kickoff times, where data is available.
-- Playback settings and native or embedded player interfaces.
+- Reorganized playback settings, bottom playback controls, and a saved source preference.
+- Native or embedded player interfaces.
 - Fullscreen and landscape viewing experiments.
+- Scoreboard matching improvements; reliable live scores remain in development.
 
 This is an early demo. These items are not a promise of complete, reliable, or currently downloadable functionality.
 
@@ -61,6 +63,8 @@ When an installable build is published, it will be linked from the [Releases pag
 - The repository does not yet contain app source or an installable build.
 - Playback depends on external providers; services, streams, and formats may change or be unavailable.
 - Event data, logos, and schedules may be incomplete or unavailable.
+- Live scores may be unreliable, and some controls depend on the active player.
+- Live video/audio playback and video-only picture-in-picture have not been verified.
 - Device, Android-version, and player compatibility have not been established.
 - No application screenshots are available in this repository yet.
 
