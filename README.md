@@ -29,7 +29,7 @@ KOR+ is an early Android app concept for browsing sports events and exploring a 
 
 ## My story
 
-I'm Reey, a young developer from Morocco with a passion for technology, football, and app development. I started KOR+ to learn by turning an idea for a sports app into something real: exploring the design, trying out app features, and improving through experimentation. This demo is one step in that journey, and sharing it is a way to document progress and learn from constructive feedback.
+I'm a young developer from Morocco passionate about technology, football, and app development. I started KOR+ to transform a sports app idea into reality by exploring design, testing features, and learning through experimentation. This demo marks a step in that journey, and sharing it helps document progress and gather constructive feedback.
 
 ## Features
 
