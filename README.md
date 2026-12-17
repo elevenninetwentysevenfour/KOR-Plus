@@ -13,6 +13,21 @@
 
 > **Developer preview** · KOR+ is under active development. Some features and playback compatibility remain experimental.
 
+## Features
+
+- Browse football and basketball match schedules.
+- Open available streams with custom player controls and playback preferences.
+- Switch between Arabic and English, four themes, and three Liquid Glass modes.
+
+## How it works
+
+1. Choose Football or Basketball to browse available match listings.
+2. Select an event to view available playback options.
+3. Open an authorized available feed and use the player controls.
+4. Customize appearance, language and playback preferences in Settings.
+
+Schedules and playback availability depend on external services. The app does not guarantee access to any particular broadcast.
+
 ## Install
 
 1. Open [KOR+ v0.5.1 release](https://github.com/elevenninetwentysevenfour/KOR-Plus/releases/tag/v0.5.1).
@@ -20,6 +35,14 @@
 3. Open the APK and follow Android's installation prompts.
 
 **Requirements:** Android 8.0 or later. This is a debug/development build. Updates require the same signing certificate. The release includes a SHA-256 checksum in its notes.
+
+### Updates with Obtainium
+
+[Obtainium](https://github.com/ImranR98/Obtainium) can track APK releases directly from GitHub. Add the repository URL below as an app source and check for updates. Installation requires a compatible APK and matching signing certificate. Obtainium integration has not been separately tested.
+
+```text
+https://github.com/elevenninetwentysevenfour/KOR-Plus
+```
 
 ## Screenshots
 
@@ -47,17 +70,15 @@
 
 KOR+ is an independent Android sports media player with football and basketball browsing, customizable appearance and playback preferences. External content availability varies. Use only content you have permission to access and distribute.
 
-## Features
-
-- Browse football and basketball match schedules.
-- Open available streams with custom player controls and playback preferences.
-- Switch between Arabic and English, four themes, and three Liquid Glass modes.
-
 ## Compatibility
 
 - Android 8.0+; advanced glass effects on supported Android 13+ devices.
 - Tested on physical Android 13+ hardware and an API 36 emulator, including video playback.
 - Performance varies by device and selected Liquid Glass mode.
+
+## Source availability
+
+This repository currently distributes APK releases, documentation and screenshots. The Android application source code is not publicly included.
 
 ## My story
 
@@ -72,7 +93,7 @@ I'm a young developer from Morocco who enjoys technology, football and app desig
 
 ## Feedback
 
-Report bugs and suggestions in [Issues](https://github.com/elevenninetwentysevenfour/KOR-Plus/issues). Remove personal information and credentials from logs.
+Report bugs and suggestions in [Issues](https://github.com/elevenninetwentysevenfour/KOR-Plus/issues). For device compatibility reports, include your device model, Android version, KOR+ version, selected Liquid Glass mode and a short description of what worked or failed. Remove personal information and credentials from logs and screenshots.
 
 [Changelog](CHANGELOG.md) · [All releases](https://github.com/elevenninetwentysevenfour/KOR-Plus/releases)
 
