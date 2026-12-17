@@ -1,5 +1,19 @@
 # Changelog
 
+## v0.5.1 — Liquid Glass Edition
+
+- Added Full, Reduced and Off glass effects.
+- Added toolbar blur and refraction on supported Android 13+ hardware.
+- Added transparent theme-aware KOR+ branding.
+- Refined selection, press feedback, sheets and native player overlays.
+- Retained four themes, Arabic and English, and existing playback preferences.
+
+[Download v0.5.1](https://github.com/elevenninetwentysevenfour/KOR-Plus/releases/tag/v0.5.1)
+
+---
+
+# Changelog
+
 Notable changes to KOR+ are documented here. This project is in early demo development.
 
 ## [0.3.1] - Early demo
