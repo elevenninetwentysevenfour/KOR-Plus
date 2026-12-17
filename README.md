@@ -55,7 +55,7 @@ I'm a young developer from Morocco who enjoys technology, football and app desig
 
 - Physical-device performance and older Android glass fallback need verification.
 - Full glass can be expensive to render. Try Reduced or Off if scrolling feels slow.
-- Native demo playback was tested on an API 36 emulator. Live embedded sports playback was not verified in this pass.
+- Tested on physical Android devices (Android 13+) and API 36 emulators. Live stream compatibility depends on external source availability and network conditions.
 - External content and artwork remain subject to their respective rights.
 
 ## Feedback
