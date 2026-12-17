@@ -13,6 +13,14 @@
 
 > **Developer preview** · KOR+ is under active development. Some features and playback compatibility remain experimental.
 
+## Install
+
+1. Open [KOR+ v0.5.1 release](https://github.com/elevenninetwentysevenfour/KOR-Plus/releases/tag/v0.5.1).
+2. Download `KOR-Plus-0.5.1-Liquid-Glass.apk` from **Assets**.
+3. Open the APK and follow Android's installation prompts.
+
+**Requirements:** Android 8.0 or later. This is a debug/development build. Updates require the same signing certificate. The release includes a SHA-256 checksum in its notes.
+
 ## Screenshots
 
 <p align="center">
@@ -35,17 +43,21 @@
 - Refined selection indicators, press feedback, sheets and native player overlays.
 - Four themes, Arabic and English, and existing playback preferences.
 
-## Install
-
-1. Open [KOR+ v0.5.1 release](https://github.com/elevenninetwentysevenfour/KOR-Plus/releases/tag/v0.5.1).
-2. Download `KOR-Plus-0.5.1-Liquid-Glass.apk` from **Assets**.
-3. Open the APK and follow Android's installation prompts.
-
-**Requirements:** Android 8.0 or later. This is a debug/development build. Updates require the same signing certificate. The release includes a SHA-256 checksum in its notes.
-
 ## About
 
 KOR+ is an independent Android sports media player with football and basketball browsing, customizable appearance and playback preferences. External content availability varies. Use only content you have permission to access and distribute.
+
+## Features
+
+- Browse football and basketball match schedules.
+- Open available streams with custom player controls and playback preferences.
+- Switch between Arabic and English, four themes, and three Liquid Glass modes.
+
+## Compatibility
+
+- Android 8.0+; advanced glass effects on supported Android 13+ devices.
+- Video playback tested on an API 36 emulator using a demo feed.
+- Physical-device performance and 60/120 Hz smoothness have not been independently verified.
 
 ## My story
 
@@ -55,7 +67,7 @@ I'm a young developer from Morocco who enjoys technology, football and app desig
 
 - Physical-device performance and older Android glass fallback need verification.
 - Full glass can be expensive to render. Try Reduced or Off if scrolling feels slow.
-- Tested on physical Android devices (Android 13+) and API 36 emulators. Live stream compatibility depends on external source availability and network conditions.
+- Live stream compatibility depends on external source availability and network conditions. Live embedded playback has not been verified in the documented test pass.
 - External content and artwork remain subject to their respective rights.
 
 ## Feedback
