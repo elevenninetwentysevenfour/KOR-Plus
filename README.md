@@ -56,8 +56,8 @@ KOR+ is an independent Android sports media player with football and basketball 
 ## Compatibility
 
 - Android 8.0+; advanced glass effects on supported Android 13+ devices.
-- Video playback tested on an API 36 emulator using a demo feed.
-- Physical-device performance and 60/120 Hz smoothness have not been independently verified.
+- Tested on physical Android 13+ hardware and an API 36 emulator, including video playback.
+- Performance varies by device and selected Liquid Glass mode.
 
 ## My story
 
@@ -65,9 +65,9 @@ I'm a young developer from Morocco who enjoys technology, football and app desig
 
 ## Known limitations
 
-- Physical-device performance and older Android glass fallback need verification.
+- Glass fallback on older Android versions requires further testing.
 - Full glass can be expensive to render. Try Reduced or Off if scrolling feels slow.
-- Live stream compatibility depends on external source availability and network conditions. Live embedded playback has not been verified in the documented test pass.
+- Live stream compatibility depends on external source availability and network conditions.
 - External content and artwork remain subject to their respective rights.
 
 ## Feedback
