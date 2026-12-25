@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.6.0 — Evolution preview
+
+- Added Match Centre, favourites, reminders and selected replays.
+- Added offline schedule caching, spoiler controls and partial French support.
+- Revised embedded playback recovery and bounded retries.
+- Contains ads. Startup and live playback need further device testing.
+
+
 ## v0.5.1 — Liquid Glass Edition
 
 - Added Full, Reduced and Off glass effects.
